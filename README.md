@@ -6,6 +6,28 @@
 
 This repository contains the NEXTSTEP AI platform's React frontend, FastAPI backend, and AI subsystem. The backend in `backend/` owns authenticated APIs, authorization, and persistence; the frontend in `frontend/` consumes those APIs. See [backend/README.md](backend/README.md) for setup, migrations, and endpoint contracts.
 
+## Platform Screenshots
+
+### Landing Page & AI Blueprint Preview
+Describe a project idea and preview feasibility, recommended tech stack, timeline, and key risks before getting started.
+
+![Landing Page](docs/screenshots/landing-page.png)
+
+### Faculty Registration & Portal Access
+Role-based authentication and onboarding for faculty mentors and students (`Student Portal` / `Faculty Log in`).
+
+![Faculty Registration Page](docs/screenshots/faculty-registration.jpg)
+
+### Student Dashboard & Workspace
+Student workspace with project creation, AI blueprint view, weekly milestones, and the NEXTSTEP AI Assistant.
+
+![Student Dashboard](docs/screenshots/student-dashboard.jpg)
+
+### Faculty Supervision Dashboard
+Supervision overview tracking assigned projects, in-progress teams, projects requiring attention, pending reviews, completion metrics, and AI-generated portfolio digests.
+
+![Faculty Supervision Dashboard](docs/screenshots/faculty-dashboard.jpg)
+
 ## AI capabilities
 
 1. **Multi-agent project blueprint**: feasibility, scope, technology recommendations, week-wise plan, risk assessment, and deterministic quality checks orchestrated with LangGraph.
